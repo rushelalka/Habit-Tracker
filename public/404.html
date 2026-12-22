@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>HabitFlow</title>
+    <script>
+      const path = window.location.pathname.replace("/habit-tracker", "");
+      const query = window.location.search;
+      window.location.replace(
+        "/habit-tracker/?/" + path.slice(1) + query.replace(/^\?/, "&")
+      );
+    </script>
+  </head>
+</html>
